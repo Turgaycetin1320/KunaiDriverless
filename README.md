@@ -1,8 +1,8 @@
 # Kunai-External
 
-Kunai is **Valorant External** using a **1-Day Exploit** to **Read/Write Memory**. <br /> 
+Kunai is  using a **1-Day Exploit** to **Read/Write Memory**. <br /> 
 Driverless confirmed working on **Windows 10 and Windows 11**, including systems with **HVCI enabled**. <br />
-You will need to **update** the **Valorant External** because it was updated a couple weeks ago. <br /> 
+You will need to **update** the  because it was updated a couple weeks ago. <br /> 
 
 # How does the driverless work?
 Kunai uses a **BYOVD (Bring Your Own Vulnerable Driver)** technique temporarily for the **1-Day Exploit**. <br />
@@ -42,12 +42,11 @@ After we finish cleanup we set our process as a **Process-Protected Light (PPL) 
 </details>
 <img width="1939" height="590" alt="image" src="https://github.com/user-attachments/assets/d3d09934-7db8-4569-8a5e-14771b6740a3" />
 
-# Valorant External
-The **Valorant External** has **ESP and Aimbot** that was **tested in unrated**. <br />
-The Features it has is Box(Corner/Full), Health Bars, Agent and Weapon Names and uses **Discord Overlay**. <br />
-If you get a report **Valorant** will take a **GPU Screenshot** and Discord does not block that. <br />
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/da5c0702-b59f-4550-8a10-146a7524a92c" />
-<img width="3840" height="1080" alt="image" src="https://github.com/user-attachments/assets/13761682-9632-47e0-b2e9-6f018473aaf7" />
+The  has  that was **tested in unrated**. <br />
+The Features it has is Box(Corner/Full), Health Bars, Agent and Weapon Names and uses **Discord Overlay**. <br />
+If you get a report  will take a **GPU Screenshot** and Discord does not block that. <br />
+
+
 
 # Follow my Github and check out my other projects!
